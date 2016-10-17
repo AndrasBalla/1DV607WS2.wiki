@@ -1,1 +1,0 @@
-[Changes](https://github.com/AndrasBalla/1DV607WS2/blob/master/src/changes.txt)
