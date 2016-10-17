@@ -1,1 +1,2 @@
-![](https://www.gliffy.com/go/share/image/s55s438yr73vrfqfalpj.png?utm_medium=live-embed&utm_source=custom)[Diagram](https://www.gliffy.com/go/share/skyfcw2g5q8of9fqlnar)
+https://github.com/AndrasBalla/1DV607WS2/blob/master/diagrams/seqViewMembers.pdf
+![](https://github.com/AndrasBalla/1DV607WS2/blob/master/diagrams/seqViewMembers.pdf)
